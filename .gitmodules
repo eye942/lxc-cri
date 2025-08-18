@@ -1,0 +1,6 @@
+[submodule "vendor/lxc"]
+	path = vendor/lxc
+	url = https://github.com/lxc/lxc.git
+[submodule "vendor/cri-api"]
+	path = vendor/cri-api
+	url = https://github.com/kubernetes/cri-api.git
