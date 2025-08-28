@@ -5,9 +5,17 @@ edition = "2024"
 
 [dependencies]
 prost = "0.14.1"
+tokio = { version = "1.47.1", features = ["rt-multi-thread"] }
+tokio-stream = "0.1.17"
 tonic = "0.14.1"
 tonic-prost = "0.14.1"
 
 [build-dependencies]
+bindgen = "0.72.0"
+git2 = "0.20.2"
 tonic-build = "*"
 tonic-prost-build = "0.14.1"
+
+[[bin]]
+name = "cri_server"
+path = "src/server/server.rs"
